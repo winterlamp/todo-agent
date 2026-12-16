@@ -60,7 +60,7 @@ env:
 
   # GCP Artifact Registry (publish 에서 ghcr 와 같은 이미지를 추가로 push). 승격 대상은 위 IMAGE(ghcr) 그대로
   GAR_REGISTRY: asia-northeast3-docker.pkg.dev
-  GAR_IMAGE: asia-northeast3-docker.pkg.dev/project1-516075/jungguen-repo/todo-gemini-agent-workflow
+  GAR_IMAGE: asia-northeast3-docker.pkg.dev/project1-516705/jungguen-repo/todo-gemini-agent-workflow
 
 jobs:
   # ── 0. 수동 실행 입력 검사 (PR · push 에서는 건너뜀) ─────────────────────────
